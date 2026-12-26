@@ -1,26 +1,28 @@
 <div align="center">
 
-  <img src="https://vercel.app" width="100%" />
-
-  <a href="https://git.io">
-    <img src="https://demolab.com" alt="Typing SVG" />
-  </a>
-
-  <br><br>
+  <h1>⚡ NEW Xeno v1.4.0</h1>
+  <p><b>Rebuilt Execution Core • Native Luau Bytecode Signing • Modern WPF & Tauri 2 UI</b></p>
 
   <p>
-    <img src="https://shields.io" />
-    <img src="https://shields.io" />
-    <img src="https://shields.io" />
-    <img src="https://shields.io" />
+    <img src="https://shields.io" alt="Version" />
+    <img src="https://shields.io" alt="Platform" />
+    <img src="https://shields.io" alt="UI" />
+    <img src="https://shields.io" alt="Status" />
+  </p>
+
+  <p>
+    <img src="https://komarev.com" alt="Views" />
+    <img src="https://shields.io" alt="Stars" />
+    <img src="https://shields.io" alt="Downloads" />
+    <img src="https://shields.io" alt="Last Commit" />
   </p>
 
   <p>
     <a href="../../releases">
-      <img src="https://shields.io⬇_Download_Latest-v1.4.0-2ea44f?style=for-the-badge" />
+      <img src="https://shields.io⬇_Download_v1.4.0-2ea44f?style=for-the-badge" alt="Download" />
     </a>
     <a href="#-dual-interface-system">
-      <img src="https://shields.io🎨_Explore_UI-WPF_%26_Tauri-1f6feb?style=for-the-badge" />
+      <img src="https://shields.io🎨_Compare_UI-1f6feb?style=for-the-badge" alt="Compare UI" />
     </a>
   </p>
 
@@ -96,6 +98,4 @@ Choose between two completely redesigned interfaces built for different workflow
 
 <div align="center">
   <sub>⚠️ Provided strictly for educational and research purposes.</sub>
-  <br><br>
-  <img src="https://vercel.app" width="100%" />
 </div>
