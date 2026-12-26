@@ -1,51 +1,101 @@
-Xeno — v1.4.0
+<div align="center">
 
+  <img src="https://vercel.app" width="100%" />
 
+  <a href="https://git.io">
+    <img src="https://demolab.com" alt="Typing SVG" />
+  </a>
 
+  <br><br>
 
-🎄 Final Release of the Year! Update v1.4.0 introduces a redesigned execution core, native Luau bytecode signing, and completely overhauled user interfaces.
+  <p>
+    <img src="https://shields.io" />
+    <img src="https://shields.io" />
+    <img src="https://shields.io" />
+    <img src="https://shields.io" />
+  </p>
 
-✨ What's New in v1.4.0
+  <p>
+    <a href="../../releases">
+      <img src="https://shields.io⬇_Download_Latest-v1.4.0-2ea44f?style=for-the-badge" />
+    </a>
+    <a href="#-dual-interface-system">
+      <img src="https://shields.io🎨_Explore_UI-WPF_%26_Tauri-1f6feb?style=for-the-badge" />
+    </a>
+  </p>
 
+</div>
 
-⚙️ Core & Stability
+---
 
-• Native Luau Bytecode Signing: Replaced the legacy attach and execution pipeline with a brand-new signing method.
-• Crash Elimination: Fixed execution crashes and resolved long-standing stability issues.
-• Faster Injection: Updated the offsets endpoint, significantly reducing attach times.
+## ⚡ Architecture & Core Upgrades
 
-🎨 Complete UI Overhaul
+Update **v1.4.0** delivers a ground-up rebuild of the execution pipeline alongside major stability and speed optimizations.
 
-Xeno now offers two distinct interfaces so you can choose the workflow that fits you best:
+| 🔐 Native Bytecode Signing | 🛡️ Zero-Crash Stability | ⚡ Instant Injection |
+| :---: | :---: | :---: |
+| Replaced the legacy attach and execution method with **native Luau bytecode signing** for maximum reliability. | Eliminated script execution crashes and resolved deep engine stability bottlenecks. | Updated the offsets endpoint, drastically cutting down injection and startup times. |
 
-Feature	WPF UI (Recommended)	Tauri UI
-Previous Name
-	Legacy UI	New UI (Electron)
-Tech Stack
-	Rebuilt modern WPF	Lightweight Tauri 2 framework
-Design & UX
-	Sleek, clean, and beginner-friendly	Modern layout with fast performance
-Exclusive Tools
-	Standard stable toolset	Beta features (e.g., Live Output Terminal)
+---
 
-🎨 Complete UI OverhaulЭкспортировать в Таблицы
-Special thanks to mxx_xx3 for building both the new Tauri 2 interface and the previous Electron UI.
+## 🎨 Dual Interface System
 
-🚀 Getting Started
+Choose between two completely redesigned interfaces built for different workflows:
 
+<table>
+  <tr>
+    <th width="50%" align="left">💎 WPF UI <i>(Recommended)</i></th>
+    <th width="50%" align="left">🔥 Tauri UI <i>(Experimental)</i></th>
+  </tr>
+  <tr>
+    <td valign="top">
+      <ul>
+        <li><b>Complete Redesign:</b> Rebuilt from the legacy UI into a sleek, modern, and clean layout.</li>
+        <li><b>Smooth Workflow:</b> Intuitive navigation with expanded built-in tools.</li>
+        <li><b>Daily Driver:</b> Optimized for maximum visual clarity and ease of use.</li>
+      </ul>
+    </td>
+    <td valign="top">
+      <ul>
+        <li><b>Tauri 2 Framework:</b> Migrated from Electron for ultra-low memory footprint and high speed.</li>
+        <li><b>Beta Features:</b> Exclusive access to tools like the <b>Live Output Terminal</b>.</li>
+        <li><b>Credits:</b> Built by <code>mxx_xx3</code> (author of both the Tauri and previous Electron UIs).</li>
+      </ul>
+    </td>
+  </tr>
+</table>
 
-Prerequisites
+---
 
-• OS: Windows 10 / Windows 11 (x64)
-• Runtime: .NET Desktop Runtime (required for WPF UI) & WebView2 (for Tauri UI)
+## 🛠️ Setup & Preview
 
-Quick Launch
+<details>
+<summary><b>📥 Installation & Quick Start (Click to expand)</b></summary>
+<br>
 
-1. Download the latest v1.4.0 release archive from the Releases tab.
-2. Extract all files into a dedicated folder.
-3. Launch either Xeno WPF or Xeno Tauri depending on your preferred UI.
-4. Open your game client and click Attach to inject.
+1. Download the **v1.4.0** archive from the [Releases](../../releases) page.
+2. Extract all files into a dedicated directory.
+3. Make sure you have **.NET Desktop Runtime** (for WPF UI) or **WebView2** (for Tauri UI) installed.
+4. Launch **Xeno WPF** or **Xeno Tauri**, open your client, and click **Attach**.
 
-⚠️ Disclaimer
+</details>
 
-This repository and its contents are provided strictly for educational and research purposes. Always comply with the Terms of Service of the software you interact with.
+<details>
+<summary><b>🖼️ Interface Preview (Click to expand)</b></summary>
+<br>
+
+> *Preview available on the official website — or drop your screenshots right here:*
+> ```markdown
+> ![WPF Preview](link-to-wpf-screenshot.png)
+> ![Tauri Preview](link-to-tauri-screenshot.png)
+> ```
+
+</details>
+
+---
+
+<div align="center">
+  <sub>⚠️ Provided strictly for educational and research purposes.</sub>
+  <br><br>
+  <img src="https://vercel.app" width="100%" />
+</div>
