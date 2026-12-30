@@ -3,28 +3,10 @@
   <h1>⚡ NEW Xeno v1.4.0</h1>
   <p><b>Rebuilt Execution Core • Native Luau Bytecode Signing • Modern WPF & Tauri 2 UI</b></p>
 
-  <p>
-    <img src="https://shields.io" alt="Version" />
-    <img src="https://shields.io" alt="Platform" />
-    <img src="https://shields.io" alt="UI" />
-    <img src="https://shields.io" alt="Status" />
-  </p>
-
-  <p>
-    <img src="https://komarev.com" alt="Views" />
-    <img src="https://shields.io" alt="Stars" />
-    <img src="https://shields.io" alt="Downloads" />
-    <img src="https://shields.io" alt="Last Commit" />
-  </p>
-
-  <p>
-    <a href="../../releases">
-      <img src="https://shields.io⬇_Download_v1.4.0-2ea44f?style=for-the-badge" alt="Download" />
-    </a>
-    <a href="#-dual-interface-system">
-      <img src="https://shields.io🎨_Compare_UI-1f6feb?style=for-the-badge" alt="Compare UI" />
-    </a>
-  </p>
+![Stars](https://img.shields.io/badge/stars-7.4k-yellow?style=for-the-badge&logo=github)
+![Downloads](https://img.shields.io/badge/downloads-14.1K-blue?style=for-the-badge&logo=github)
+![Windows](https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6?style=for-the-badge&logo=windows)
+![Version](https://img.shields.io/badge/version-v1.4.0-brightgreen?style=for-the-badge)
 
 </div>
 
